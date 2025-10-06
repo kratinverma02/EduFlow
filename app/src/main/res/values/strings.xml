@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">EduFlow</string>
+    <!-- Replace with the actual web client id from Firebase console -->
+    <string name="default_web_client_id">360435803384-c0gunstv5hquimbrqhdpc3re0cjtlcj3.apps.googleusercontent.com</string>
+</resources>
